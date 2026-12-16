@@ -1,0 +1,95 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 1317 >>
+stream
+BT /F1 9 Tf 1 0 0 1 72 790 Tm (CLOUDVAULT | PRODUCT DOCUMENTATION) Tj ET
+BT /F2 20 Tf 1 0 0 1 72 740 Tm (Troubleshooting Guide) Tj ET
+BT /F2 14 Tf 1 0 0 1 72 700 Tm (Finding the Error Code) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 674 Tm (When the desktop client cannot sync a file, it shows an error code in the status) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 658 Tm (menu. Click the system tray icon, choose Sync Issues and note the code that starts) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 642 Tm (with the letter E. The codes below cover the most common problems.) Tj ET
+BT /F2 14 Tf 1 0 0 1 72 616 Tm (Common Error Codes) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 590 Tm (E1001 - Sync paused. The client was paused manually, or paused automatically) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 574 Tm (because the device is on battery power or a metered connection. Click Resume Sync) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 558 Tm (in the status menu to continue.) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 532 Tm (E2004 - File name too long. The full path of the file is longer than 255) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 516 Tm (characters. Rename the file or move it closer to the root of the CloudVault) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 500 Tm (folder.) Tj ET
+BT /F1 9 Tf 1 0 0 1 72 40 Tm (Page 1 of 3) Tj ET
+BT /F1 9 Tf 1 0 0 1 72 28 Tm (\(c\) 2026 CloudVault Inc. All rights reserved.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 1294 >>
+stream
+BT /F1 9 Tf 1 0 0 1 72 790 Tm (CLOUDVAULT | PRODUCT DOCUMENTATION) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 740 Tm (E3017 - Storage quota exceeded. Your account has used all of the storage in your) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 724 Tm (plan. Uploads are blocked but downloads continue to work. Delete files, empty the) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 708 Tm (Trash, or upgrade your plan to continue uploading.) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 682 Tm (E4031 - Authentication token expired. The client can no longer prove that you are) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 666 Tm (signed in. This happens after a password change, or after 90 days without signing) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 650 Tm (in. Sign out of the client and sign in again. You do not need to reinstall the) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 634 Tm (client.) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 608 Tm (E5009 - Network timeout. The client could not reach the CloudVault servers. Check) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 592 Tm (that your firewall allows outgoing connections on port 443 and that your proxy) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 576 Tm (settings are correct. The client retries automatically every 5 minutes.) Tj ET
+BT /F1 9 Tf 1 0 0 1 72 40 Tm (Page 2 of 3) Tj ET
+BT /F1 9 Tf 1 0 0 1 72 28 Tm (\(c\) 2026 CloudVault Inc. All rights reserved.) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 1104 >>
+stream
+BT /F1 9 Tf 1 0 0 1 72 790 Tm (CLOUDVAULT | PRODUCT DOCUMENTATION) Tj ET
+BT /F2 14 Tf 1 0 0 1 72 740 Tm (Slow Syncing) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 714 Tm (If syncing is slow, first check the bandwidth limits under Preferences. Large) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 698 Tm (files are uploaded in chunks, so progress may look uneven. The first sync of a) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 682 Tm (folder with a very large number of small files takes longer than later syncs.) Tj ET
+BT /F2 14 Tf 1 0 0 1 72 656 Tm (Collecting Diagnostics) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 630 Tm (If the problem continues, open the Help menu and choose Export Diagnostics. The) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 614 Tm (client creates a zip file with logs and settings, without including the contents) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 598 Tm (of your files. Attach this zip file when you contact support, so that the support) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 582 Tm (team can find the cause quickly.) Tj ET
+BT /F1 9 Tf 1 0 0 1 72 40 Tm (Page 3 of 3) Tj ET
+BT /F1 9 Tf 1 0 0 1 72 28 Tm (\(c\) 2026 CloudVault Inc. All rights reserved.) Tj ET
+endstream
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000127 00000 n 
+0000000197 00000 n 
+0000000272 00000 n 
+0000000408 00000 n 
+0000001777 00000 n 
+0000001913 00000 n 
+0000003259 00000 n 
+0000003396 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+4553
+%%EOF

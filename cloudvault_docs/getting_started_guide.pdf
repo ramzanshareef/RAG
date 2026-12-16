@@ -1,0 +1,96 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 1463 >>
+stream
+BT /F1 9 Tf 1 0 0 1 72 790 Tm (CLOUDVAULT | PRODUCT DOCUMENTATION) Tj ET
+BT /F2 20 Tf 1 0 0 1 72 740 Tm (Getting Started Guide) Tj ET
+BT /F2 14 Tf 1 0 0 1 72 700 Tm (What is CloudVault) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 674 Tm (CloudVault is a file sync and backup service. Files placed in the CloudVault) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 658 Tm (folder on one device are available on all of your other devices, in the web app) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 642 Tm (and in the mobile apps. Every new account starts on the Free plan with 5 GB of) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 626 Tm (storage.) Tj ET
+BT /F2 14 Tf 1 0 0 1 72 600 Tm (Installing the Desktop Client) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 574 Tm (The desktop client runs on Windows 10 and 11, macOS 12 or later, and Ubuntu 22.04) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 558 Tm (or later. The client needs at least 4 GB of RAM and 500 MB of free disk space.) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 542 Tm (Download the installer from the Downloads page of your account and sign in with) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 526 Tm (your email address and password.) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 500 Tm (We strongly recommend turning on two-factor authentication during setup. Two-) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 484 Tm (factor authentication can be enabled later under Account Settings, then Security.) Tj ET
+BT /F1 9 Tf 1 0 0 1 72 40 Tm (Page 1 of 3) Tj ET
+BT /F1 9 Tf 1 0 0 1 72 28 Tm (\(c\) 2026 CloudVault Inc. All rights reserved.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 1206 >>
+stream
+BT /F1 9 Tf 1 0 0 1 72 790 Tm (CLOUDVAULT | PRODUCT DOCUMENTATION) Tj ET
+BT /F2 14 Tf 1 0 0 1 72 740 Tm (Your First Sync) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 714 Tm (After sign-in the client creates a folder named CloudVault in your home directory.) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 698 Tm (Any file you copy into this folder is uploaded automatically. The sync status icon) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 682 Tm (in the system tray shows whether files are up to date, syncing, or paused.) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 656 Tm (Selective sync lets you choose which cloud folders are downloaded to a device,) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 640 Tm (which saves disk space. You can limit upload and download speed under Preferences,) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 624 Tm (then Bandwidth.) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 598 Tm (The Free plan supports up to 2 linked devices. Paid plans support an unlimited) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 582 Tm (number of devices. To link a new device on the Free plan you must first unlink an) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 566 Tm (existing one.) Tj ET
+BT /F1 9 Tf 1 0 0 1 72 40 Tm (Page 2 of 3) Tj ET
+BT /F1 9 Tf 1 0 0 1 72 28 Tm (\(c\) 2026 CloudVault Inc. All rights reserved.) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 1095 >>
+stream
+BT /F1 9 Tf 1 0 0 1 72 790 Tm (CLOUDVAULT | PRODUCT DOCUMENTATION) Tj ET
+BT /F2 14 Tf 1 0 0 1 72 740 Tm (Sharing Files and Folders) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 714 Tm (Right-click a file or folder and choose Share to create a link or to invite people) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 698 Tm (by email. Invited people can be given view or edit permission. A shared folder can) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 682 Tm (have up to 250 members.) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 656 Tm (Share links on the Pro, Team and Enterprise plans can be protected with a password) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 640 Tm (and set to expire on a chosen date. Share links on the Free plan cannot be) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 624 Tm (password protected.) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 598 Tm (You can stop sharing at any time from the Shared tab of the web app. Stopping a) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 582 Tm (share removes access immediately for everyone except the owner.) Tj ET
+BT /F1 9 Tf 1 0 0 1 72 40 Tm (Page 3 of 3) Tj ET
+BT /F1 9 Tf 1 0 0 1 72 28 Tm (\(c\) 2026 CloudVault Inc. All rights reserved.) Tj ET
+endstream
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000127 00000 n 
+0000000197 00000 n 
+0000000272 00000 n 
+0000000408 00000 n 
+0000001923 00000 n 
+0000002059 00000 n 
+0000003317 00000 n 
+0000003454 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+4602
+%%EOF

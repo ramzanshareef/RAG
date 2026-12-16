@@ -1,0 +1,91 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 1044 >>
+stream
+BT /F1 9 Tf 1 0 0 1 72 790 Tm (CLOUDVAULT | PRODUCT DOCUMENTATION) Tj ET
+BT /F2 20 Tf 1 0 0 1 72 740 Tm (Support Runbook \(Internal\)) Tj ET
+BT /F2 14 Tf 1 0 0 1 72 700 Tm (Incident Severity Levels) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 674 Tm (INTERNAL USE ONLY. Do not share this document with customers. P1 means the service) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 658 Tm (is down or data is at risk for many customers. For a P1 incident the on-call) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 642 Tm (engineer must respond within 15 minutes and the support lead must be notified at) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 626 Tm (once.) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 600 Tm (P2 means a major feature is degraded for many customers, and the response target) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 584 Tm (is 1 hour. P3 means a problem that affects a single customer, and the response) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 568 Tm (target is 1 business day.) Tj ET
+BT /F1 9 Tf 1 0 0 1 72 40 Tm (Page 1 of 3) Tj ET
+BT /F1 9 Tf 1 0 0 1 72 28 Tm (\(c\) 2026 CloudVault Inc. All rights reserved.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 1182 >>
+stream
+BT /F1 9 Tf 1 0 0 1 72 790 Tm (CLOUDVAULT | PRODUCT DOCUMENTATION) Tj ET
+BT /F2 14 Tf 1 0 0 1 72 740 Tm (Refunds and Credits) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 714 Tm (Support agents may approve refunds of up to 200 US dollars. Refunds above 200 US) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 698 Tm (dollars need approval from the support manager. Annual plan refunds within 30 days) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 682 Tm (of purchase are always allowed. Never promise a refund to a customer before it is) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 666 Tm (approved.) Tj ET
+BT /F2 14 Tf 1 0 0 1 72 640 Tm (Resetting Two-Factor Authentication) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 614 Tm (Never reset two-factor authentication on the basis of a chat message alone. Verify) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 598 Tm (the identity of the account owner with two identifiers: the billing email address) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 582 Tm (and the last four digits of the card on file. Record the verification in the) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 566 Tm (ticket before making the reset.) Tj ET
+BT /F1 9 Tf 1 0 0 1 72 40 Tm (Page 2 of 3) Tj ET
+BT /F1 9 Tf 1 0 0 1 72 28 Tm (\(c\) 2026 CloudVault Inc. All rights reserved.) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 983 >>
+stream
+BT /F1 9 Tf 1 0 0 1 72 790 Tm (CLOUDVAULT | PRODUCT DOCUMENTATION) Tj ET
+BT /F2 14 Tf 1 0 0 1 72 740 Tm (Handling Customer Data) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 714 Tm (Never ask a customer for a password. Do not copy customer file names or contents) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 698 Tm (outside the ticket. Requests from lawyers or authorities must be forwarded to the) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 682 Tm (legal team and must not be answered by support.) Tj ET
+BT /F2 14 Tf 1 0 0 1 72 656 Tm (Escalating to Engineering) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 630 Tm (To escalate a technical problem, post in the eng-support channel and attach the) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 614 Tm (diagnostics zip exported by the customer. Enterprise customers have a named) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 598 Tm (contact, who must be copied on every escalation.) Tj ET
+BT /F1 9 Tf 1 0 0 1 72 40 Tm (Page 3 of 3) Tj ET
+BT /F1 9 Tf 1 0 0 1 72 28 Tm (\(c\) 2026 CloudVault Inc. All rights reserved.) Tj ET
+endstream
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000127 00000 n 
+0000000197 00000 n 
+0000000272 00000 n 
+0000000408 00000 n 
+0000001504 00000 n 
+0000001640 00000 n 
+0000002874 00000 n 
+0000003011 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+4046
+%%EOF

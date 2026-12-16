@@ -1,0 +1,84 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 852 >>
+stream
+BT /F1 9 Tf 1 0 0 1 72 790 Tm (CLOUDVAULT | PRODUCT DOCUMENTATION) Tj ET
+BT /F2 20 Tf 1 0 0 1 72 740 Tm (Release Notes) Tj ET
+BT /F2 14 Tf 1 0 0 1 72 700 Tm (Version 4.2 \(March 2026\)) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 674 Tm (Resumable uploads now support files of up to 50 GB through the desktop client and) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 658 Tm (the API. Fixed an issue in which error E4031 appeared after a password change.) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 642 Tm (Added a native build for Linux on ARM and a dark mode for the desktop client.) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 616 Tm (Known issue: the first sync of a folder with more than 500,000 files can take) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 600 Tm (several hours.) Tj ET
+BT /F1 9 Tf 1 0 0 1 72 40 Tm (Page 1 of 3) Tj ET
+BT /F1 9 Tf 1 0 0 1 72 28 Tm (\(c\) 2026 CloudVault Inc. All rights reserved.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 937 >>
+stream
+BT /F1 9 Tf 1 0 0 1 72 790 Tm (CLOUDVAULT | PRODUCT DOCUMENTATION) Tj ET
+BT /F2 14 Tf 1 0 0 1 72 740 Tm (Version 4.1 \(January 2026\)) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 714 Tm (Added a bandwidth scheduler that lets you set different speed limits for different) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 698 Tm (times of day. Improved selective sync so that large folders are listed faster.) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 682 Tm (Added support for Ubuntu 22.04.) Tj ET
+BT /F2 14 Tf 1 0 0 1 72 656 Tm (Updating the Client) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 630 Tm (The desktop client updates itself automatically. To update manually, open the Help) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 614 Tm (menu and choose Check for Updates, or download the latest installer from the) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 598 Tm (Downloads page.) Tj ET
+BT /F1 9 Tf 1 0 0 1 72 40 Tm (Page 2 of 3) Tj ET
+BT /F1 9 Tf 1 0 0 1 72 28 Tm (\(c\) 2026 CloudVault Inc. All rights reserved.) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 746 >>
+stream
+BT /F1 9 Tf 1 0 0 1 72 790 Tm (CLOUDVAULT | PRODUCT DOCUMENTATION) Tj ET
+BT /F2 14 Tf 1 0 0 1 72 740 Tm (Version 4.0 \(October 2025\)) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 714 Tm (New design for the desktop client and the web app. Introduced the admin console) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 698 Tm (for Team plan administrators. Dropped support for Windows 8 and macOS 11, which no) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 682 Tm (longer receive updates. Single uploads were limited to 5 GB in this version.) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 656 Tm (Customers on unsupported operating systems can continue to use the web app.) Tj ET
+BT /F1 9 Tf 1 0 0 1 72 40 Tm (Page 3 of 3) Tj ET
+BT /F1 9 Tf 1 0 0 1 72 28 Tm (\(c\) 2026 CloudVault Inc. All rights reserved.) Tj ET
+endstream
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000127 00000 n 
+0000000197 00000 n 
+0000000272 00000 n 
+0000000408 00000 n 
+0000001311 00000 n 
+0000001447 00000 n 
+0000002435 00000 n 
+0000002572 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+3370
+%%EOF
